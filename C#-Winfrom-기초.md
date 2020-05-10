@@ -29,7 +29,7 @@ namespace WindowsFormsApp2
         {
             /*public Form1 이라는 창 화면을 
               InitializeComponent();함수를 적용해
-              디자인한 화면으로적용*/
+              디자인한 화면으로적용 (필수) */
             InitializeComponent();
 
             /*button1이 클릭되었을 때 button_Click() 함수 적용 */
@@ -46,7 +46,18 @@ namespace WindowsFormsApp2
 
 `
 
+Program.cs 에서의 객체 생성
+`
+            /* Form1 객체를 새로 생성한 뒤 
+               Application.Run()을 통해서 창에 보여준다.
+             */
+            Application.Run(new Form1());`
 
 
+Form1.Designer.cs는 내가 만들고자하는 윈도우 창을 
+미리보기 형식으로 버튼이나 텍스트 박스 등을 설정하고 구축하는 역할 
 
+Form1.cs는 Form1.Designer.cs에서 만들어진 요소들을 실제 다루는 코드를 작성 public partial class Form1 : Form은 
+Form1.Designer.cs와 Form1.css가 애초에 같은 클래스인 인것을 
+같은 cs 파일로 나누었기 때문에 public class라고 사용하지 않는다.
 
